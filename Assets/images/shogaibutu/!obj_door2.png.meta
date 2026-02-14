@@ -1,0 +1,2613 @@
+fileFormatVersion: 2
+guid: af51f614c90604f4b8875609c6d2f4e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1866463570870944807
+    second: '!obj_door2_0'
+  - first:
+      213: -5525217746239412993
+    second: '!obj_door2_1'
+  - first:
+      213: 4091389355155867178
+    second: '!obj_door2_2'
+  - first:
+      213: -8264232714267318923
+    second: '!obj_door2_3'
+  - first:
+      213: 317469594025701064
+    second: '!obj_door2_4'
+  - first:
+      213: -8376526511684894652
+    second: '!obj_door2_5'
+  - first:
+      213: -9117402275068795154
+    second: '!obj_door2_6'
+  - first:
+      213: -6703803980479107109
+    second: '!obj_door2_7'
+  - first:
+      213: -7408584100149928724
+    second: '!obj_door2_8'
+  - first:
+      213: -1246237562017871406
+    second: '!obj_door2_9'
+  - first:
+      213: 8599848872645294733
+    second: '!obj_door2_10'
+  - first:
+      213: -7883594406634525164
+    second: '!obj_door2_11'
+  - first:
+      213: 6879816385076733261
+    second: '!obj_door2_12'
+  - first:
+      213: -7205607122908267350
+    second: '!obj_door2_13'
+  - first:
+      213: 4894264990149627983
+    second: '!obj_door2_14'
+  - first:
+      213: 7869834991216847671
+    second: '!obj_door2_15'
+  - first:
+      213: 6081367316211621765
+    second: '!obj_door2_16'
+  - first:
+      213: -28422054884332739
+    second: '!obj_door2_17'
+  - first:
+      213: 6771396672319814215
+    second: '!obj_door2_18'
+  - first:
+      213: 6720622970994300807
+    second: '!obj_door2_19'
+  - first:
+      213: -8725646097166133839
+    second: '!obj_door2_20'
+  - first:
+      213: -2943679668505086644
+    second: '!obj_door2_21'
+  - first:
+      213: 4746574982050173482
+    second: '!obj_door2_22'
+  - first:
+      213: -1276915358318630680
+    second: '!obj_door2_23'
+  - first:
+      213: -1636609271668246859
+    second: '!obj_door2_24'
+  - first:
+      213: -3746421032652393497
+    second: '!obj_door2_25'
+  - first:
+      213: 6152415845630863360
+    second: '!obj_door2_26'
+  - first:
+      213: 7403845033855676716
+    second: '!obj_door2_27'
+  - first:
+      213: -2128067099187923319
+    second: '!obj_door2_28'
+  - first:
+      213: -7134331718818701635
+    second: '!obj_door2_29'
+  - first:
+      213: 2790161261373249224
+    second: '!obj_door2_30'
+  - first:
+      213: -2950568635018696896
+    second: '!obj_door2_31'
+  - first:
+      213: -5447579781338713384
+    second: '!obj_door2_32'
+  - first:
+      213: 999422119926404291
+    second: '!obj_door2_33'
+  - first:
+      213: 5296656429982927315
+    second: '!obj_door2_34'
+  - first:
+      213: -2935190356322212031
+    second: '!obj_door2_35'
+  - first:
+      213: 4134012001978951144
+    second: '!obj_door2_36'
+  - first:
+      213: 1977149682190594444
+    second: '!obj_door2_37'
+  - first:
+      213: -4909525839644966314
+    second: '!obj_door2_38'
+  - first:
+      213: -991671993800397993
+    second: '!obj_door2_39'
+  - first:
+      213: -1874584102527452402
+    second: '!obj_door2_40'
+  - first:
+      213: -4369930152740810633
+    second: '!obj_door2_41'
+  - first:
+      213: 4678326460507813387
+    second: '!obj_door2_42'
+  - first:
+      213: 1520689053336413398
+    second: '!obj_door2_43'
+  - first:
+      213: -9186497798122097657
+    second: '!obj_door2_44'
+  - first:
+      213: 1858463540999987691
+    second: '!obj_door2_45'
+  - first:
+      213: 8523452850722403234
+    second: '!obj_door2_46'
+  - first:
+      213: 6505258547618266097
+    second: '!obj_door2_47'
+  - first:
+      213: 6611440063990602053
+    second: '!obj_door2_48'
+  - first:
+      213: -6017177888373521905
+    second: '!obj_door2_49'
+  - first:
+      213: -1507780734823104256
+    second: '!obj_door2_50'
+  - first:
+      213: 897075384480368306
+    second: '!obj_door2_51'
+  - first:
+      213: -2817261291583288713
+    second: '!obj_door2_52'
+  - first:
+      213: -4112059647349164807
+    second: '!obj_door2_53'
+  - first:
+      213: -7690501492041815401
+    second: '!obj_door2_54'
+  - first:
+      213: -2951107554497405421
+    second: '!obj_door2_55'
+  - first:
+      213: -3950312318015829615
+    second: '!obj_door2_56'
+  - first:
+      213: -6698873848949941642
+    second: '!obj_door2_57'
+  - first:
+      213: -919091891619093030
+    second: '!obj_door2_58'
+  - first:
+      213: -1471002883560114296
+    second: '!obj_door2_59'
+  - first:
+      213: 2325857677057990417
+    second: '!obj_door2_60'
+  - first:
+      213: -6897059271489631017
+    second: '!obj_door2_61'
+  - first:
+      213: -821948251783557886
+    second: '!obj_door2_62'
+  - first:
+      213: 3687097106152282656
+    second: '!obj_door2_63'
+  - first:
+      213: 7202144030974518574
+    second: '!obj_door2_64'
+  - first:
+      213: 7111390496440198124
+    second: '!obj_door2_65'
+  - first:
+      213: 4702309869030130028
+    second: '!obj_door2_66'
+  - first:
+      213: -9062555317432093083
+    second: '!obj_door2_67'
+  - first:
+      213: 6258848795501712817
+    second: '!obj_door2_68'
+  - first:
+      213: 6808362414384519162
+    second: '!obj_door2_69'
+  - first:
+      213: -1528633089828130186
+    second: '!obj_door2_70'
+  - first:
+      213: -6368209793448033448
+    second: '!obj_door2_71'
+  - first:
+      213: -200718900407305206
+    second: '!obj_door2_72'
+  - first:
+      213: 3945318364458172516
+    second: '!obj_door2_73'
+  - first:
+      213: -3128664574443585258
+    second: '!obj_door2_74'
+  - first:
+      213: -5460749551385014778
+    second: '!obj_door2_75'
+  - first:
+      213: -7371275856528512161
+    second: '!obj_door2_76'
+  - first:
+      213: 2751582932801933401
+    second: '!obj_door2_77'
+  - first:
+      213: -5379213141663983830
+    second: '!obj_door2_78'
+  - first:
+      213: -8947543577761338588
+    second: '!obj_door2_79'
+  - first:
+      213: -2860887088478607836
+    second: '!obj_door2_80'
+  - first:
+      213: 65175214150678424
+    second: '!obj_door2_81'
+  - first:
+      213: -5407707082962033288
+    second: '!obj_door2_82'
+  - first:
+      213: -8445130186676586629
+    second: '!obj_door2_83'
+  - first:
+      213: 4741797311547063112
+    second: '!obj_door2_84'
+  - first:
+      213: 6703784626490981211
+    second: '!obj_door2_85'
+  - first:
+      213: 950726376236415996
+    second: '!obj_door2_86'
+  - first:
+      213: -819282672841098191
+    second: '!obj_door2_87'
+  - first:
+      213: 7962697974052146668
+    second: '!obj_door2_88'
+  - first:
+      213: -2511492865388760936
+    second: '!obj_door2_89'
+  - first:
+      213: -803981975535626507
+    second: '!obj_door2_90'
+  - first:
+      213: -8665871735563756816
+    second: '!obj_door2_91'
+  - first:
+      213: 4700319960455554736
+    second: '!obj_door2_92'
+  - first:
+      213: -166358531907395019
+    second: '!obj_door2_93'
+  - first:
+      213: -6593340852410028711
+    second: '!obj_door2_94'
+  - first:
+      213: 749171636716517021
+    second: '!obj_door2_95'
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: '!obj_door2_0'
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbb700754df816e0800000000000000
+      internalID: -1866463570870944807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_1'
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff427b0dbbb7253b0800000000000000
+      internalID: -5525217746239412993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_2'
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2641eff0f887c830800000000000000
+      internalID: 4091389355155867178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_3'
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5752fe4d12c8f4d80800000000000000
+      internalID: -8264232714267318923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_4'
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cea3eae9e0e76400800000000000000
+      internalID: 317469594025701064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_5'
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4404163b48990cb80800000000000000
+      internalID: -8376526511684894652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_6'
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6af28dfea787180800000000000000
+      internalID: -9117402275068795154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_7'
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf61bb4ccd47f2a0800000000000000
+      internalID: -6703803980479107109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_8'
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecd4f5630c6f2990800000000000000
+      internalID: -7408584100149928724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_9'
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 671
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d90d2a4a8974bee0800000000000000
+      internalID: -1246237562017871406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_10'
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 671
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8af0185cfcc85770800000000000000
+      internalID: 8599848872645294733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_11'
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 671
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41eea4ff7a8d79290800000000000000
+      internalID: -7883594406634525164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_12'
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 575
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4529682d840a7f50800000000000000
+      internalID: 6879816385076733261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_13'
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 575
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac3708af7a800c90800000000000000
+      internalID: -7205607122908267350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_14'
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 575
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40df7ed31cebe340800000000000000
+      internalID: 4894264990149627983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_15'
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 575
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b6b647a35473d60800000000000000
+      internalID: 7869834991216847671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_16'
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 575
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fd6778a5b556450800000000000000
+      internalID: 6081367316211621765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_17'
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 575
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b25daaa460b9ff0800000000000000
+      internalID: -28422054884332739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_18'
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 575
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a72e6a565d8fd50800000000000000
+      internalID: 6771396672319814215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_19'
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 575
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78712771cf2744d50800000000000000
+      internalID: 6720622970994300807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_20'
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 575
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b593a6ea1748e680800000000000000
+      internalID: -8725646097166133839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_21'
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 575
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45f63210f2f527d0800000000000000
+      internalID: -2943679668505086644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_22'
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 575
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a225bd83cc83fd140800000000000000
+      internalID: 4746574982050173482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_23'
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 575
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e86d2b3f3c774ee0800000000000000
+      internalID: -1276915358318630680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_24'
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b67a1ed9889949e0800000000000000
+      internalID: -1636609271668246859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_25'
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 479
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3b3b19be9020cc0800000000000000
+      internalID: -3746421032652393497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_26'
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 479
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008ef4d5d95c16550800000000000000
+      internalID: 6152415845630863360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_27'
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 479
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21f10fb4ddbfb660800000000000000
+      internalID: 7403845033855676716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_28'
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 479
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98635be8f369772e0800000000000000
+      internalID: -2128067099187923319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_29'
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 479
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe520ed913cdfc90800000000000000
+      internalID: -7134331718818701635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_30'
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 479
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6553262e4a8b620800000000000000
+      internalID: 2790161261373249224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_31'
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 479
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0472d4095797d07d0800000000000000
+      internalID: -2950568635018696896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_32'
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 479
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2b4b72d0f4664b0800000000000000
+      internalID: -5447579781338713384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_33'
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 479
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c491e67f19aedd00800000000000000
+      internalID: 999422119926404291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_34'
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 479
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9cb6ec5f0818940800000000000000
+      internalID: 5296656429982927315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_35'
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 479
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14723471ceb1447d0800000000000000
+      internalID: -2935190356322212031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_36'
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5282b4306fe5930800000000000000
+      internalID: 4134012001978951144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_37'
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 383
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c813fba192f307b10800000000000000
+      internalID: 1977149682190594444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_38'
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 383
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6524c58b24cdddbb0800000000000000
+      internalID: -4909525839644966314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_39'
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 383
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75be2d3639fdc32f0800000000000000
+      internalID: -991671993800397993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_40'
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 383
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bb143d0b32cf5e0800000000000000
+      internalID: -1874584102527452402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_41'
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 383
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7709d90dda3ea53c0800000000000000
+      internalID: -4369930152740810633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_42'
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 383
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06f0e50121cce040800000000000000
+      internalID: 4678326460507813387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_43'
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 383
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d421f513a29a1510800000000000000
+      internalID: 1520689053336413398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_44'
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 383
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704360dbce0038080800000000000000
+      internalID: -9186497798122097657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_45'
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 383
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1a1557eb69ac910800000000000000
+      internalID: 1858463540999987691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_46'
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 383
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a379136533694670800000000000000
+      internalID: 8523452850722403234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_47'
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 383
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb3cd6ce22574a50800000000000000
+      internalID: 6505258547618266097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_48'
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 287
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54912f395bd80cb50800000000000000
+      internalID: 6611440063990602053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_49'
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 287
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0249254790be7ca0800000000000000
+      internalID: -6017177888373521905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_50'
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 287
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00101b50969431be0800000000000000
+      internalID: -1507780734823104256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_51'
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 287
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b603bc2f4d037c00800000000000000
+      internalID: 897075384480368306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_52'
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 287
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a48b328c317e8d0800000000000000
+      internalID: -2817261291583288713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_53'
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 287
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4f88099870fe6c0800000000000000
+      internalID: -4112059647349164807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_54'
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 287
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a6c3693a9d54590800000000000000
+      internalID: -7690501492041815401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_55'
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 287
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ed538905f8b07d0800000000000000
+      internalID: -2951107554497405421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_56'
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 287
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19901dc50ebad29c0800000000000000
+      internalID: -3950312318015829615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_57'
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 287
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a5f2ef9b1d803a0800000000000000
+      internalID: -6698873848949941642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_58'
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 287
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad52a1c4bcabe33f0800000000000000
+      internalID: -919091891619093030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_59'
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 287
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887f2ddcba2f59be0800000000000000
+      internalID: -1471002883560114296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_60'
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 191
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f182ffb3b174020800000000000000
+      internalID: 2325857677057990417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_61'
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 191
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dccb008229b840a0800000000000000
+      internalID: -6897059271489631017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_62'
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 191
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d00bc7b6ad794f0800000000000000
+      internalID: -821948251783557886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_63'
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 191
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ad39078433b2330800000000000000
+      internalID: 3687097106152282656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_64'
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 191
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25af6b66d723f360800000000000000
+      internalID: 7202144030974518574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_65'
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 191
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3286f8afbb0b260800000000000000
+      internalID: 7111390496440198124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_66'
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 191
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61ca5779e5f14140800000000000000
+      internalID: 4702309869030130028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_67'
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 191
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566f12b44f55b3280800000000000000
+      internalID: -9062555317432093083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_68'
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 191
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5d2c691d5ebd650800000000000000
+      internalID: 6258848795501712817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_69'
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 191
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7928b2b892c7e50800000000000000
+      internalID: 6808362414384519162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_70'
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 191
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672f2e8cd4439cae0800000000000000
+      internalID: -1528633089828130186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_71'
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 191
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853cd5edee29f97a0800000000000000
+      internalID: -6368209793448033448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_72'
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 95
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cf3893937e63df0800000000000000
+      internalID: -200718900407305206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_73'
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 95
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460ca57362690c630800000000000000
+      internalID: 3945318364458172516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_74'
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 95
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61101fa5520c494d0800000000000000
+      internalID: -3128664574443585258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_75'
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 95
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e825e17358734b0800000000000000
+      internalID: -5460749551385014778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_76'
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 95
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b6436c9a7f3b990800000000000000
+      internalID: -7371275856528512161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_77'
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 95
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950dfaf49169f2620800000000000000
+      internalID: 2751582932801933401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_78'
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 95
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a275100e5223955b0800000000000000
+      internalID: -5379213141663983830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_79'
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 95
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b253ba580f3d380800000000000000
+      internalID: -8947543577761338588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_80'
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 95
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4262bb4c9561c48d0800000000000000
+      internalID: -2860887088478607836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_81'
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 95
+        width: 39
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8977c9f038c87e000800000000000000
+      internalID: 65175214150678424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_82'
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 95
+        width: 39
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8752fae2f07f3f4b0800000000000000
+      internalID: -5407707082962033288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_83'
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 95
+        width: 39
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77b635e6dedcca80800000000000000
+      internalID: -8445130186676586629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_84'
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 47
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b3aaf188f3ec140800000000000000
+      internalID: 4741797311547063112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_85'
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 0
+        width: 47
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b38b08990a80d50800000000000000
+      internalID: 6703784626490981211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_86'
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 47
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb7a2e1a98a13d00800000000000000
+      internalID: 950726376236415996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_87'
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 47
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c7ca2ffb251a4f0800000000000000
+      internalID: -819282672841098191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_88'
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 47
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedc9158e9f218e60800000000000000
+      internalID: 7962697974052146668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_89'
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 47
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890339e9b82652dd0800000000000000
+      internalID: -2511492865388760936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_90'
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6d16627aea7d4f0800000000000000
+      internalID: -803981975535626507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_91'
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fadf9cf193acb780800000000000000
+      internalID: -8665871735563756816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_92'
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6a1a5c914ea3140800000000000000
+      internalID: 4700319960455554736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_93'
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532ed40fbc9f0bdf0800000000000000
+      internalID: -166358531907395019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_94'
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d67018d6fbf74a0800000000000000
+      internalID: -6593340852410028711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!obj_door2_95'
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96394262a7956a00800000000000000
+      internalID: 749171636716517021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      '!obj_door2_0': -1866463570870944807
+      '!obj_door2_1': -5525217746239412993
+      '!obj_door2_10': 8599848872645294733
+      '!obj_door2_11': -7883594406634525164
+      '!obj_door2_12': 6879816385076733261
+      '!obj_door2_13': -7205607122908267350
+      '!obj_door2_14': 4894264990149627983
+      '!obj_door2_15': 7869834991216847671
+      '!obj_door2_16': 6081367316211621765
+      '!obj_door2_17': -28422054884332739
+      '!obj_door2_18': 6771396672319814215
+      '!obj_door2_19': 6720622970994300807
+      '!obj_door2_2': 4091389355155867178
+      '!obj_door2_20': -8725646097166133839
+      '!obj_door2_21': -2943679668505086644
+      '!obj_door2_22': 4746574982050173482
+      '!obj_door2_23': -1276915358318630680
+      '!obj_door2_24': -1636609271668246859
+      '!obj_door2_25': -3746421032652393497
+      '!obj_door2_26': 6152415845630863360
+      '!obj_door2_27': 7403845033855676716
+      '!obj_door2_28': -2128067099187923319
+      '!obj_door2_29': -7134331718818701635
+      '!obj_door2_3': -8264232714267318923
+      '!obj_door2_30': 2790161261373249224
+      '!obj_door2_31': -2950568635018696896
+      '!obj_door2_32': -5447579781338713384
+      '!obj_door2_33': 999422119926404291
+      '!obj_door2_34': 5296656429982927315
+      '!obj_door2_35': -2935190356322212031
+      '!obj_door2_36': 4134012001978951144
+      '!obj_door2_37': 1977149682190594444
+      '!obj_door2_38': -4909525839644966314
+      '!obj_door2_39': -991671993800397993
+      '!obj_door2_4': 317469594025701064
+      '!obj_door2_40': -1874584102527452402
+      '!obj_door2_41': -4369930152740810633
+      '!obj_door2_42': 4678326460507813387
+      '!obj_door2_43': 1520689053336413398
+      '!obj_door2_44': -9186497798122097657
+      '!obj_door2_45': 1858463540999987691
+      '!obj_door2_46': 8523452850722403234
+      '!obj_door2_47': 6505258547618266097
+      '!obj_door2_48': 6611440063990602053
+      '!obj_door2_49': -6017177888373521905
+      '!obj_door2_5': -8376526511684894652
+      '!obj_door2_50': -1507780734823104256
+      '!obj_door2_51': 897075384480368306
+      '!obj_door2_52': -2817261291583288713
+      '!obj_door2_53': -4112059647349164807
+      '!obj_door2_54': -7690501492041815401
+      '!obj_door2_55': -2951107554497405421
+      '!obj_door2_56': -3950312318015829615
+      '!obj_door2_57': -6698873848949941642
+      '!obj_door2_58': -919091891619093030
+      '!obj_door2_59': -1471002883560114296
+      '!obj_door2_6': -9117402275068795154
+      '!obj_door2_60': 2325857677057990417
+      '!obj_door2_61': -6897059271489631017
+      '!obj_door2_62': -821948251783557886
+      '!obj_door2_63': 3687097106152282656
+      '!obj_door2_64': 7202144030974518574
+      '!obj_door2_65': 7111390496440198124
+      '!obj_door2_66': 4702309869030130028
+      '!obj_door2_67': -9062555317432093083
+      '!obj_door2_68': 6258848795501712817
+      '!obj_door2_69': 6808362414384519162
+      '!obj_door2_7': -6703803980479107109
+      '!obj_door2_70': -1528633089828130186
+      '!obj_door2_71': -6368209793448033448
+      '!obj_door2_72': -200718900407305206
+      '!obj_door2_73': 3945318364458172516
+      '!obj_door2_74': -3128664574443585258
+      '!obj_door2_75': -5460749551385014778
+      '!obj_door2_76': -7371275856528512161
+      '!obj_door2_77': 2751582932801933401
+      '!obj_door2_78': -5379213141663983830
+      '!obj_door2_79': -8947543577761338588
+      '!obj_door2_8': -7408584100149928724
+      '!obj_door2_80': -2860887088478607836
+      '!obj_door2_81': 65175214150678424
+      '!obj_door2_82': -5407707082962033288
+      '!obj_door2_83': -8445130186676586629
+      '!obj_door2_84': 4741797311547063112
+      '!obj_door2_85': 6703784626490981211
+      '!obj_door2_86': 950726376236415996
+      '!obj_door2_87': -819282672841098191
+      '!obj_door2_88': 7962697974052146668
+      '!obj_door2_89': -2511492865388760936
+      '!obj_door2_9': -1246237562017871406
+      '!obj_door2_90': -803981975535626507
+      '!obj_door2_91': -8665871735563756816
+      '!obj_door2_92': 4700319960455554736
+      '!obj_door2_93': -166358531907395019
+      '!obj_door2_94': -6593340852410028711
+      '!obj_door2_95': 749171636716517021
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

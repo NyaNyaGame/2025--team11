@@ -1,0 +1,1937 @@
+fileFormatVersion: 2
+guid: e8eedd0e88a5a477d9eafb779847b178
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2740612203686699476
+    second: Outside_D_0
+  - first:
+      213: 4136365768795387303
+    second: Outside_D_1
+  - first:
+      213: 379667882912286818
+    second: Outside_D_2
+  - first:
+      213: 8757734546212728132
+    second: Outside_D_3
+  - first:
+      213: -1169564231949287618
+    second: Outside_D_4
+  - first:
+      213: -4807464946818721932
+    second: Outside_D_5
+  - first:
+      213: 8729858025051326200
+    second: Outside_D_6
+  - first:
+      213: -8694963368675893921
+    second: Outside_D_7
+  - first:
+      213: 4324886793539750858
+    second: Outside_D_8
+  - first:
+      213: -7132335812763483087
+    second: Outside_D_9
+  - first:
+      213: 7029994074733619068
+    second: Outside_D_10
+  - first:
+      213: -6837877266062564212
+    second: Outside_D_11
+  - first:
+      213: 1246952298509840809
+    second: Outside_D_12
+  - first:
+      213: 6320061947628635620
+    second: Outside_D_13
+  - first:
+      213: -668489475675604269
+    second: Outside_D_14
+  - first:
+      213: 540462193091398295
+    second: Outside_D_15
+  - first:
+      213: 2715086215817601393
+    second: Outside_D_16
+  - first:
+      213: 5012574146700676755
+    second: Outside_D_17
+  - first:
+      213: 7577394057119270158
+    second: Outside_D_18
+  - first:
+      213: 8250503319112828066
+    second: Outside_D_19
+  - first:
+      213: 8566739229768578821
+    second: Outside_D_20
+  - first:
+      213: -5026071438184804936
+    second: Outside_D_21
+  - first:
+      213: -3768492905961920428
+    second: Outside_D_22
+  - first:
+      213: -138138693279446329
+    second: Outside_D_23
+  - first:
+      213: -2463075409968563003
+    second: Outside_D_24
+  - first:
+      213: 1811139281781287233
+    second: Outside_D_25
+  - first:
+      213: -2288171069034051136
+    second: Outside_D_26
+  - first:
+      213: -5973204192400402892
+    second: Outside_D_27
+  - first:
+      213: 913386282283276436
+    second: Outside_D_28
+  - first:
+      213: 5368294315946652292
+    second: Outside_D_29
+  - first:
+      213: 6132561936475320794
+    second: Outside_D_30
+  - first:
+      213: 7280550589147999413
+    second: Outside_D_31
+  - first:
+      213: 7005018388654440794
+    second: Outside_D_32
+  - first:
+      213: -4870520328407118483
+    second: Outside_D_33
+  - first:
+      213: 1587819534861100288
+    second: Outside_D_34
+  - first:
+      213: 8925487551154154756
+    second: Outside_D_35
+  - first:
+      213: 2010438091672823940
+    second: Outside_D_36
+  - first:
+      213: 3405200106963289002
+    second: Outside_D_37
+  - first:
+      213: 123193986266371718
+    second: Outside_D_38
+  - first:
+      213: -6194844919449771617
+    second: Outside_D_39
+  - first:
+      213: 8211014340655167212
+    second: Outside_D_40
+  - first:
+      213: -7097293680682724487
+    second: Outside_D_41
+  - first:
+      213: -3692894544117906497
+    second: Outside_D_42
+  - first:
+      213: -2908194048502057556
+    second: Outside_D_43
+  - first:
+      213: -8772169379857037815
+    second: Outside_D_44
+  - first:
+      213: 5209371426786568028
+    second: Outside_D_45
+  - first:
+      213: 4979272919077580644
+    second: Outside_D_46
+  - first:
+      213: 4655796172474587972
+    second: Outside_D_47
+  - first:
+      213: -7071236961915303099
+    second: Outside_D_48
+  - first:
+      213: 5198377574897852404
+    second: Outside_D_49
+  - first:
+      213: -8254155293120359975
+    second: Outside_D_50
+  - first:
+      213: -381058748483429365
+    second: Outside_D_51
+  - first:
+      213: 759294218601362847
+    second: Outside_D_52
+  - first:
+      213: -2370890373546470125
+    second: Outside_D_53
+  - first:
+      213: 2584956264426248555
+    second: Outside_D_54
+  - first:
+      213: -483753747556149624
+    second: Outside_D_55
+  - first:
+      213: -1484567525267947779
+    second: Outside_D_56
+  - first:
+      213: 297657649144134950
+    second: Outside_D_57
+  - first:
+      213: -913199302113433509
+    second: Outside_D_58
+  - first:
+      213: -3400520196129960377
+    second: Outside_D_59
+  - first:
+      213: -6494603012650302787
+    second: Outside_D_60
+  - first:
+      213: -6994973832693220642
+    second: Outside_D_61
+  - first:
+      213: 3156509316698534093
+    second: Outside_D_62
+  - first:
+      213: 878959179592794979
+    second: Outside_D_63
+  - first:
+      213: -2495035807376690432
+    second: Outside_D_64
+  - first:
+      213: -3511172149988523234
+    second: Outside_D_65
+  - first:
+      213: 6420031121383426074
+    second: Outside_D_66
+  - first:
+      213: 42211587451932072
+    second: Outside_D_67
+  - first:
+      213: 154518260481904654
+    second: Outside_D_68
+  - first:
+      213: -2964987288239970560
+    second: Outside_D_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Outside_D_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 96
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1a8d3674c980620800000000000000
+      internalID: 2740612203686699476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_1
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 624
+        width: 434
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5722650c2576930800000000000000
+      internalID: 4136365768795387303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_2
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 597
+        width: 18
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2688c9d8de9d44500800000000000000
+      internalID: 379667882912286818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_3
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 623
+        width: 145
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d2d285b29b98970800000000000000
+      internalID: 8757734546212728132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_4
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 680
+        width: 95
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ff8a4178fd4cfe0800000000000000
+      internalID: -1169564231949287618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_5
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 631
+        width: 129
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4775ab61a14784db0800000000000000
+      internalID: -4807464946818721932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 607
+        width: 144
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f607cafe9fa62970800000000000000
+      internalID: 8729858025051326200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_7
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 548
+        width: 47
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d1a0352e8455780800000000000000
+      internalID: -8694963368675893921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_8
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 623
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb07bedf95150c30800000000000000
+      internalID: 4324886793539750858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 582
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1348f65fd5ad40d90800000000000000
+      internalID: -7132335812763483087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_10
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 580
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77299d4d5e8f8160800000000000000
+      internalID: 7029994074733619068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_11
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 589
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c842f9aeadafa11a0800000000000000
+      internalID: -6837877266062564212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_12
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 616
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1398442801e4110800000000000000
+      internalID: 1246952298509840809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_13
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 599
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e54ed23bde55b750800000000000000
+      internalID: 6320061947628635620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_14
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 604
+        width: 50
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dab44a1d5c09b6f0800000000000000
+      internalID: -668489475675604269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_15
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 551
+        width: 90
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79acdb9408b108700800000000000000
+      internalID: 540462193091398295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_16
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 535
+        width: 92
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1712e54378ceda520800000000000000
+      internalID: 2715086215817601393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_17
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 576
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e8660f0ad309540800000000000000
+      internalID: 5012574146700676755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_18
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 579
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0500c98fbf482960800000000000000
+      internalID: 7577394057119270158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_19
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 591
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4c6e14e0daf7270800000000000000
+      internalID: 8250503319112828066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_20
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 528
+        width: 45
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50772c1e0fb23e670800000000000000
+      internalID: 8566739229768578821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 481
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd024ff7aecf3ab0800000000000000
+      internalID: -5026071438184804936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_22
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 490
+        width: 75
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4586f891baf93bbc0800000000000000
+      internalID: -3768492905961920428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_23
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 479
+        width: 93
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca8751279b351ef0800000000000000
+      internalID: -138138693279446329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_24
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 543
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccf2dde6f561ddd0800000000000000
+      internalID: -2463075409968563003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_25
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 541
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1496459b495722910800000000000000
+      internalID: 1811139281781287233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_26
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 489
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c946e43988ce30e0800000000000000
+      internalID: -2288171069034051136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_27
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 504
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43699153f6aea1da0800000000000000
+      internalID: -5973204192400402892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_28
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 443
+        width: 118
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49895320cfffcac00800000000000000
+      internalID: 913386282283276436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_29
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 461
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482bfb7ec33008a40800000000000000
+      internalID: 5368294315946652292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_30
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 452
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad171bae69c3b1550800000000000000
+      internalID: 6132561936475320794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_31
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 464
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc6d63df26b90560800000000000000
+      internalID: 7280550589147999413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_32
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 451
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51c3dc3c13d63160800000000000000
+      internalID: 7005018388654440794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_33
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 437
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d89f1019f686cb0800000000000000
+      internalID: -4870520328407118483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_34
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 433
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00562de4471190610800000000000000
+      internalID: 1587819534861100288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_35
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 433
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40de6b573a3bddb70800000000000000
+      internalID: 8925487551154154756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_36
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 413
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488a219eac286eb10800000000000000
+      internalID: 2010438091672823940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_37
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 293
+        width: 133
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa34baca473b14f20800000000000000
+      internalID: 3405200106963289002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_38
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 383
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6861fdd174ca5b100800000000000000
+      internalID: 123193986266371718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_39
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 404
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9120911e5d770aa0800000000000000
+      internalID: -6194844919449771617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_40
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 385
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6b36cf90263f170800000000000000
+      internalID: 8211014340655167212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_41
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 144
+        width: 58
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97318402009518d90800000000000000
+      internalID: -7097293680682724487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_42
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 144
+        width: 46
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3cfd85af330ccc0800000000000000
+      internalID: -3692894544117906497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_43
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 143
+        width: 94
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca53121dbe404a7d0800000000000000
+      internalID: -2908194048502057556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_44
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 239
+        width: 96
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906001c0d6ef24680800000000000000
+      internalID: -8772169379857037815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 187
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57eea456b76b4840800000000000000
+      internalID: 5209371426786568028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_46
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 156
+        width: 150
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f675da65ee91540800000000000000
+      internalID: 4979272919077580644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_47
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 143
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b98fe83f5bc9040800000000000000
+      internalID: 4655796172474587972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_48
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 15
+        width: 159
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b0d6ab27beddd90800000000000000
+      internalID: -7071236961915303099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_49
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 87
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff9428bcd8542840800000000000000
+      internalID: 5198377574897852404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_50
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 95
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d196a84e79537d80800000000000000
+      internalID: -8254155293120359975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_51
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 93
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c1712561536baf0800000000000000
+      internalID: -381058748483429365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_52
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 77
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95fdb3a11e898a00800000000000000
+      internalID: 759294218601362847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_53
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 44
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3159e5b44c7e81fd0800000000000000
+      internalID: -2370890373546470125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_54
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 53
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b691c0dd60c9fd320800000000000000
+      internalID: 2584956264426248555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_55
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 42
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886d626978c5949f0800000000000000
+      internalID: -483753747556149624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_56
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 30
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfeb25b83b1c56be0800000000000000
+      internalID: -1484567525267947779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_57
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 37
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62df9e90e0e712400800000000000000
+      internalID: 297657649144134950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_58
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 12
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58e464b21aa353f0800000000000000
+      internalID: -913199302113433509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_59
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ec12af5eceec0d0800000000000000
+      internalID: -3400520196129960377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_60
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 13
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db20cc948f88ed5a0800000000000000
+      internalID: -6494603012650302787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_61
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 6
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edafa213c5cdcee90800000000000000
+      internalID: -6994973832693220642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_62
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 16
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0f608ef7c2ecb20800000000000000
+      internalID: 3156509316698534093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_63
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 21
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36382b787b0b23c00800000000000000
+      internalID: 878959179592794979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_64
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 10
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003be67072adf5dd0800000000000000
+      internalID: -2495035807376690432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_65
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 6
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1380b6588fc54fc0800000000000000
+      internalID: -3511172149988523234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_66
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 9
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1803054a48881950800000000000000
+      internalID: 6420031121383426074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_67
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 6
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad4a731737f59000800000000000000
+      internalID: 42211587451932072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_68
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 4
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00d55b0a85f42200800000000000000
+      internalID: 154518260481904654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Outside_D_69
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 12
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00768e045cf3ad6d0800000000000000
+      internalID: -2964987288239970560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Outside_D_0: 2740612203686699476
+      Outside_D_1: 4136365768795387303
+      Outside_D_10: 7029994074733619068
+      Outside_D_11: -6837877266062564212
+      Outside_D_12: 1246952298509840809
+      Outside_D_13: 6320061947628635620
+      Outside_D_14: -668489475675604269
+      Outside_D_15: 540462193091398295
+      Outside_D_16: 2715086215817601393
+      Outside_D_17: 5012574146700676755
+      Outside_D_18: 7577394057119270158
+      Outside_D_19: 8250503319112828066
+      Outside_D_2: 379667882912286818
+      Outside_D_20: 8566739229768578821
+      Outside_D_21: -5026071438184804936
+      Outside_D_22: -3768492905961920428
+      Outside_D_23: -138138693279446329
+      Outside_D_24: -2463075409968563003
+      Outside_D_25: 1811139281781287233
+      Outside_D_26: -2288171069034051136
+      Outside_D_27: -5973204192400402892
+      Outside_D_28: 913386282283276436
+      Outside_D_29: 5368294315946652292
+      Outside_D_3: 8757734546212728132
+      Outside_D_30: 6132561936475320794
+      Outside_D_31: 7280550589147999413
+      Outside_D_32: 7005018388654440794
+      Outside_D_33: -4870520328407118483
+      Outside_D_34: 1587819534861100288
+      Outside_D_35: 8925487551154154756
+      Outside_D_36: 2010438091672823940
+      Outside_D_37: 3405200106963289002
+      Outside_D_38: 123193986266371718
+      Outside_D_39: -6194844919449771617
+      Outside_D_4: -1169564231949287618
+      Outside_D_40: 8211014340655167212
+      Outside_D_41: -7097293680682724487
+      Outside_D_42: -3692894544117906497
+      Outside_D_43: -2908194048502057556
+      Outside_D_44: -8772169379857037815
+      Outside_D_45: 5209371426786568028
+      Outside_D_46: 4979272919077580644
+      Outside_D_47: 4655796172474587972
+      Outside_D_48: -7071236961915303099
+      Outside_D_49: 5198377574897852404
+      Outside_D_5: -4807464946818721932
+      Outside_D_50: -8254155293120359975
+      Outside_D_51: -381058748483429365
+      Outside_D_52: 759294218601362847
+      Outside_D_53: -2370890373546470125
+      Outside_D_54: 2584956264426248555
+      Outside_D_55: -483753747556149624
+      Outside_D_56: -1484567525267947779
+      Outside_D_57: 297657649144134950
+      Outside_D_58: -913199302113433509
+      Outside_D_59: -3400520196129960377
+      Outside_D_6: 8729858025051326200
+      Outside_D_60: -6494603012650302787
+      Outside_D_61: -6994973832693220642
+      Outside_D_62: 3156509316698534093
+      Outside_D_63: 878959179592794979
+      Outside_D_64: -2495035807376690432
+      Outside_D_65: -3511172149988523234
+      Outside_D_66: 6420031121383426074
+      Outside_D_67: 42211587451932072
+      Outside_D_68: 154518260481904654
+      Outside_D_69: -2964987288239970560
+      Outside_D_7: -8694963368675893921
+      Outside_D_8: 4324886793539750858
+      Outside_D_9: -7132335812763483087
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
